@@ -1,12 +1,12 @@
-King's Field Additional II (PSP) - English translation v1.0 - SHA-1 checksums
+King's Field Additional II (PSP) - English translation v1.0.1 - SHA-1 checksums
 
 The release download
-713c1645e2bfbca041c1333cab71d7d990bc409c  KingsFieldAdditionalII-EN-v1.0.zip
+05d90e9fa2969b438ceaf1c14f8e01b3775d3295  KingsFieldAdditionalII-EN-v1.0.1.zip
 
 Files inside the zip
-ad42bab90426f6cc3162ec006c9c9a8ec94b437b  KingsFieldAdditionalII-EN-v1.0.xdelta
-8c94ba6ed8a4e51590f8e4409c2dad6f191894bb  README.txt
+9f2824ec896b675f3689ee2a223860c66e85a1a6  KingsFieldAdditionalII-EN-v1.0.1.xdelta
+04f5a777d8be6bc256bf1dd83694340848b1001c  README.txt
 
 Your disc image, 822,738,944 bytes before and after patching
 1c4c950bbb0d3b89aef5cb498568e158b1106a9b  before patching: King's Field - Additional II (Asia).iso
-7288bf2eabd0d916cf756b10461a551811b9f824  after patching with KingsFieldAdditionalII-EN-v1.0.xdelta
+c5783bd44ee48172b1b65b9c11915f74dd8ed9e6  after patching with KingsFieldAdditionalII-EN-v1.0.1.xdelta

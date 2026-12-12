@@ -1,4 +1,4 @@
-# King's Field Additional II (PSP) English translation v1.0
+# King's Field Additional II (PSP) English translation v1.0.1
 
 An unofficial fan translation patch for **King's Field Additional II** (キングスフィールド アディショナルII).
 It contains only the changes to the game's disc image, not the game. You need your own disc image
@@ -11,7 +11,7 @@ Ten-odd years after the King of Rikistria fell, earthquakes shake the ruined tow
 the Republic's Council sends a survey team down into the Labyrinth of the Holy Land. When word comes
 that the Survey Leader has died at his post, his son sets out for Trauzit to learn the truth.
 
-**[Download the patch (v1.0)](https://github.com/suddenlythis/kings-field-additional-ii-psp-english/releases/tag/v1.0)**
+**[Download the patch (v1.0.1)](https://github.com/suddenlythis/kings-field-additional-ii-psp-english/releases/tag/v1.0.1)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -20,7 +20,7 @@ that the Survey Leader has died at his post, his son sets out for Trauzit to lea
 
 ## Progress
 
-Version 1.0: all the text, the pictures with text and the movie captions are translated.
+Version 1.0.1: all the text, the pictures with text and the movie captions are translated.
 
 | Area | Status | Details |
 |---|---|---|
@@ -111,7 +111,7 @@ Verdite.
 
 **Room.** Some names are shorter than a literal translation would be, because the game leaves little
 room for them. Location and character name plates hold 16 letters and item lists 17. In the item
-info boxes the damage types are two-letter codes (SL ST PI FI EA WI WA LI DK for Slash, Strike,
+info boxes the damage types are two-letter codes (SL ST PR FR EA WN WA LT DK for Slash, Strike,
 Pierce, Fire, Earth, Wind, Water, Light and Dark), where the Japanese has one kanji each.
 
 ## What was changed in the game
@@ -147,6 +147,7 @@ if you can.
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.1 | 2026-12-12 | Item info boxes use PR, FR, WN and LT for Pierce, Fire, Wind and Light, because a capital I looked like a 1 in the game font ("FI00" read as "F100") |
 | v1.0 | 2026-12-12 | First release. All text, pictures with text, movie captions |
 
 ---
