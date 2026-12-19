@@ -1,4 +1,4 @@
-# King's Field Additional II (PSP) English translation v1.0.2
+# King's Field Additional II (PSP) English translation v1.0.3
 
 An unofficial fan translation patch for **King's Field Additional II** (キングスフィールド アディショナルII).
 It contains only the changes to the game's disc image, not the game. You need your own disc image
@@ -11,7 +11,7 @@ Ten-odd years after the King of Rikistria fell, earthquakes shake the ruined tow
 the Republic's Council sends a survey team down into the Labyrinth of the Holy Land. When word comes
 that the Survey Leader has died at his post, his son sets out for Trauzit to learn the truth.
 
-**[Download the patch (v1.0.2)](https://github.com/suddenlythis/kings-field-additional-ii-psp-english/releases/tag/v1.0.2)**
+**[Download the patch (v1.0.3)](https://github.com/suddenlythis/kings-field-additional-ii-psp-english/releases/tag/v1.0.3)**
  · [How to install](INSTALL.md) · [Checksums](SHA1SUMS.txt)
 
 <p align="center">
@@ -20,7 +20,7 @@ that the Survey Leader has died at his post, his son sets out for Trauzit to lea
 
 ## Progress
 
-Version 1.0.2: all the text, the pictures with text and the movie captions are translated.
+Version 1.0.3: all the text, the pictures with text and the movie captions are translated.
 
 | Area | Status | Details |
 |---|---|---|
@@ -147,6 +147,7 @@ if you can.
 
 | Version | Date | Notes |
 |---|---|---|
+| v1.0.3 | 2026-12-19 | Sound effects were fixed |
 | v1.0.2 | 2026-12-13 | Movies fixed for real PSP hardware, where the game could crash when a movie played (for example after choosing New Game). The movies look and sound the same |
 | v1.0.1 | 2026-12-12 | Item info boxes use PR, FR, WN and LT for Pierce, Fire, Wind and Light, because a capital I looked like a 1 in the game font ("FI00" read as "F100") |
 | v1.0 | 2026-12-12 | First release. All text, pictures with text, movie captions |
