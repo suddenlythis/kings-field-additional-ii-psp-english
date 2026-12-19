@@ -48,6 +48,12 @@ The patched file is 822,738,944 bytes, the same size as the original, with this 
 |---|---|
 | Patched `.iso` | `7a36a73bbd278711b5de4a802d497fbd775f15d6` |
 
+## Updating from an earlier version
+
+Each release patches the original Japanese disc image, not an image you have already patched.
+To update, apply the new patch to your original `.iso` again and replace the old English image
+with the result. Your saves are not affected.
+
 ## After patching
 
 Open the patched `.iso` in your emulator, or copy it to your PSP.

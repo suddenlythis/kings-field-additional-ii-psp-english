@@ -96,6 +96,9 @@ result as a new `.iso`. The image is large, so xdelta3 needs the `-B` option.
 Full instructions, with the checksums to verify your image and the result, are in
 [INSTALL.md](INSTALL.md).
 
+Updating from an earlier version of the patch? Apply the new patch to the original Japanese
+`.iso` again, not to an image you have already patched.
+
 ## About this translation
 
 **One translation for both games.** It follows the English translation of Additional I made by the
